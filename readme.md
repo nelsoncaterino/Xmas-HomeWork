@@ -62,16 +62,17 @@ date-de-debut: 2026-12-17
 
 ```text
 ProjetPHP/
-├── index.php
-├── login.php
-├── logout.php
-├── profile.php
-├── debug.php
-├── reset.php
-├── addition.php
-├── soustraction.php
-├── multiplication.php
-├── division.php
+├── php/
+│   ├── index.php
+│   ├── login.php
+│   ├── logout.php
+│   ├── profile.php
+│   ├── debug.php
+│   ├── reset.php
+│   ├── addition.php
+│   ├── soustraction.php
+│   ├── multiplication.php
+│   └── division.php
 ├── css/
 │   └── style.css
 ├── images/
@@ -79,7 +80,6 @@ ProjetPHP/
 │   ├── header.php
 │   ├── footer.php
 │   └── menu.php
-├── functions/
-│   └── functionsMath.php
-└── assets/
+└── functions/
+    └── functionsMath.php
 ```
