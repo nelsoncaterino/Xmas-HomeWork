@@ -1,0 +1,25 @@
+{
+  "customFileOrder.rules": {
+    ".": {
+      "order": [
+        "NightLife",
+        "Calculatrice",
+        "reset.php",
+        "debug.php",
+        "config",
+        "css",
+        "Javascript",
+        "images",
+        "assets",
+        "includes",
+        "functions",
+        "pdf",
+        ".gitignore",
+        "readme.md",
+        ".vscode",
+        "index.php"
+      ]
+    }
+  },
+  "customFileOrder.nativeExplorer": false
+}
