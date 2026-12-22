@@ -3,9 +3,34 @@
     margin    : 0;
     box-sizing: border-box;
 }
-:root{
+
+:root {
     --background-body: rgba(128, 128, 128, 0.521);
+    --border-calculatrice: rgba(0, 0, 0, 0.164);
+    --color-calculatrice: black;
+    --box-shadow-calculatrice:  2vh 0vh 0.8vh 0.4vh rgba(0, 0, 0, 0.247);
 }
+
+html,
 body {
+    height: 100%;
+    width : 100%;
+}
+
+body {
+    display         : grid;
+    place-content   : center;
+    min-height      : 100dvh;
     background-color: var(--background-body);
+}
+
+.rectangle {
+    display         : grid;
+    place-items     : center;
+    background-color: rgba(70, 69, 69, 0.178);
+    width           : 60dvh;
+    height          : 80dvh;
+    border-radius: 2rem;
+    border: 10px solid var(--border-calculatrice);
+    box-shadow: var(--box-shadow-calculatrice)
 }

@@ -13,12 +13,8 @@
 </head>
 
 <body>
-    <div class="circle"></div>
-    <img src="./images/Carousel_2_B2x.png" alt="">
-    <!-- <h1>Welcome to the final Project</h1>
-    <button type="submit">NightLife</button>
-    <button type="submit">Calculatrice</button> -->
-
+    <div class="rectangle"></div>
+    div*
     <!-- 
     <footer>
         <ul>
