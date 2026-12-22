@@ -5,36 +5,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="../css/style.css">
+    <title>Projet de fin de Prefot</title>
+    <!-- Si le fichier CSS joint est votre index.css, cette ligne Google Fonts est facultative -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <!-- Vérifiez si votre dossier css est au même niveau (./css/index.css) ou un dossier au-dessus (../css/index.css) -->
+    <link rel="stylesheet" href="./css/index.css">
 </head>
 
 <body>
-    <!DOCTYPE html>
-    <html lang="fr-BE">
+    <div class="circle"></div>
+    <img src="./images/Carousel_2_B2x.png" alt="">
+    <!-- <h1>Welcome to the final Project</h1>
+    <button type="submit">NightLife</button>
+    <button type="submit">Calculatrice</button> -->
 
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Projet de fin de Prefot</title>
-        <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
-        <link rel="stylesheet" href="./css/style.css">
-    </head>
-
-    <body>
-     
-            
-
-        <section class="hero">
-            <img src="./img/cerveau.png" alt="">
-            <div class="hero__content">
-              <img src="./images/Carousel_2_B2x.png" alt="">
-              <h1>Welco to the final Project</h1>
-        </section>
-
-   
-    
-<!-- 
+    <!-- 
     <footer>
         <ul>
             <li><a href="">Accueil</a></li>
@@ -43,10 +28,8 @@
             <li><a href="">Youtube</a></li>
             <li><a href="">Contact</a></li>
         </ul>
-    </footer> -->
-    </body>
-
-    </html>
+    </footer> 
+    -->
 </body>
 
 </html>
