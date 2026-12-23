@@ -4,8 +4,6 @@
       "order": [
         "NightLife",
         "Calculatrice",
-        "reset.php",
-        "debug.php",
         "config",
         "css",
         "Javascript",
@@ -17,7 +15,9 @@
         ".gitignore",
         "readme.md",
         ".vscode",
-        "index.php"
+        "index.php",
+        "reset.php",
+        "debug.php"
       ]
     }
   },
