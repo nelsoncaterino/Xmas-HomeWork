@@ -4,6 +4,15 @@
     box-sizing: border-box;
 }
 
+:root {
+    --color-h3-nav    : white;
+    --color-a-nav     : white;
+    --color-border-nav: rgba(255, 255, 255, 0.055);
+
+
+
+}
+
 body {
     /* display         : flex;
     justify-content : center; */
@@ -14,6 +23,98 @@ body {
 
 }
 
+.not_connected,
+.connected {
+    display        : flex;
+    justify-content: space-between;
+    align-items    : center;
+    width          : 100%;
+    padding        : 0 1.5rem;
+    box-sizing     : border-box;
+    padding        : 1rem;
+    border         : 0.2rem solid var(--color-border-nav);
+    border-radius  : 0.4rem;
+    backdrop-filter: blur(12px);
+    border         : 1px solid rgba(232, 213, 183, 0.18);
+
+    h3 {
+        margin: 0;
+        color : var(--color-h3-nav);
+    }
+
+    ul {
+        display    : flex;
+        align-items: center;
+        gap        : 1rem;
+        list-style : none;
+        margin     : 0;
+        padding    : 0;
+    }
+
+    a {
+        position       : relative;
+        display        : inline-flex;
+        align-items    : center;
+        justify-content: center;
+        text-decoration: none;
+        padding        : 0.25rem 0.5rem;
+        color          : var(--color-a-nav);
+
+        &::after {
+            content         : "";
+            position        : absolute;
+            bottom          : 0;
+            left            : 50%;
+            /* Place le début de la barre au milieu du lien */
+            width           : 30px;
+            height          : 1px;
+            background-color: red;
+
+            /* Centre la barre (-50%) et la réduit à 0 */
+            transform       : translateX(-50%) scaleX(0);
+            transform-origin: center;
+            /* Fait grandir la barre depuis le milieu */
+            transition      : transform 0.8s ease;
+        }
+
+        &:hover::after {
+            /* Conserve le centrage (-50%) tout en affichant la largeur complète */
+            transform: translateX(-50%) scaleX(1);
+        }
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    /* 
 .circle {
 
     width           : 80dvh;
@@ -23,23 +124,23 @@ body {
     opacity         : 100%;
     filter          : blur(1.5em);
 
-}
+} */
 
-/* h1{
+    /* h1{
     display: grid;
     place-items: center;
     margin-top: -10dvh;
     font-size: 5rem;
 }*/
-img {
+    /* img {
     position: absolute;
     z-index: 99999;
     /* display    : flex;
     justify-self: center; */
-    /* width      : 110dvh; */
-}
+    /* width      : 110dvh;
+} */
 
-/*button{
+    /*button{
     display: grid;
     place-items: center;
     margin: 0 auto;
