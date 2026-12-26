@@ -50,7 +50,17 @@
         </ul>
     </footer> 
     -->
-    <script src="../Javascript/main.js"></script>
+<script>
+    const ecran = document.querySelector('.ecran');
+    const touches = document.querySelectorAll('.grid-numbers, .grid-numbers-zero');
+
+    touches.forEach(touche => {
+        touche.addEventListener('click', () => {
+            const valeur = touche.textContent;
+            ecran.textContent = ecran.textContent === '0' ? valeur : ecran.textContent + valeur;
+        });
+    });
+</script>
 </body>
 
 </html>

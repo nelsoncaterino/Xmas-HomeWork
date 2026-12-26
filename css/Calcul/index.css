@@ -45,7 +45,14 @@ body {
     place-items          : center;
     gap                  : 2rem;
 }
+.grid-operateurs{
+    display: grid;
+    place-content: right;
+    grid-template-columns: repeat(3, 105px);
+    place-content: calc(2.5em);
 
+
+}
 .numbers {
     display              : grid;
     grid-template-columns: repeat(3, 105px);
@@ -54,6 +61,7 @@ body {
 }
     .ecran {
         display: flex;
+        position: relative;
         margin-top: 2rem;
         margin-bottom: 3rem;
         justify-content: center;
@@ -63,6 +71,7 @@ body {
         place-items: center;
         border-radius: 0.8dvh;
         display    : flex;
+        font-size: 3.5rem;
         background-color: rgba(158, 158, 158, 0.685);
         box-shadow:var(--shadow);
     }
@@ -81,6 +90,8 @@ body {
         font-size       : 1.5rem;
         cursor          : pointer;
         user-select     : contain;
+        font-size: 2rem;
+
         box-shadow: 0 4px 0 rgba(0, 0, 0, 0.4);
         
         &:active{
