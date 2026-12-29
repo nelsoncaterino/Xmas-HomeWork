@@ -5,7 +5,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projet de fin de Prefot</title>
+    <title>Calculator</title>
     <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
     <link rel="stylesheet" href="../css/Calcul/index.css">
 </head>
@@ -31,11 +31,11 @@
 
         <!-- 3. Les opérateurs sont bien à l'intérieur de .rectangle -->
         <div class="operateurs">
-            <div class="grid-operateurs">+</div>
-            <div class="grid-operateurs">-</div>
-            <div class="grid-operateurs">x</div>
-            <div class="grid-operateurs">÷</div>
-            <div class="grid-operateurs">=</div>
+            <div class="operateurs">+</div>
+            <div class="operateurs">-</div>
+            <div class="operateurs">x</div>
+            <div class="operateurs">÷</div>
+            <div class="operateurs">=</div>
         </div>
     </div> <!-- Fermeture de .rectangle -->
 
@@ -50,17 +50,17 @@
         </ul>
     </footer> 
     -->
-<script>
-    const ecran = document.querySelector('.ecran');
-    const touches = document.querySelectorAll('.grid-numbers, .grid-numbers-zero');
+    <script>
+        const ecran = document.querySelector('.ecran');
+        const touches = document.querySelectorAll('.grid-numbers, .grid-numbers-zero');
 
-    touches.forEach(touche => {
-        touche.addEventListener('click', () => {
-            const valeur = touche.textContent;
-            ecran.textContent = ecran.textContent === '0' ? valeur : ecran.textContent + valeur;
+        touches.forEach(touche => {
+            touche.addEventListener('click', () => {
+                const valeur = touche.textContent;
+                ecran.textContent = ecran.textContent === '0' ? valeur : ecran.textContent + valeur;
+            });
         });
-    });
-</script>
+    </script>
 </body>
 
 </html>
