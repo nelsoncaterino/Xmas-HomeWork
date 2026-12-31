@@ -5,18 +5,14 @@
 }
 
 :root {
-    --background-body        : rgba(128, 128, 128, 0.521);
-    --border-calculatrice    : rgba(0, 0, 0, 0.164);
-    --color-calculatrice     : black;
+    --background-body: black;
+    --border-calculatrice: linear-gradient(90deg,
+            rgb(29, 36, 139) 0%,
+            rgb(128, 128, 185) 35%,
+            rgb(31, 33, 160) 75%,
+            rgb(43, 44, 114) 100%);
     --box-shadow-calculatrice: 2vh 0vh 0.8vh 0.4vh rgba(0, 0, 0, 0.247);
     --shadow                 : 0 4px 0 rgba(0, 0, 0, 0.4);
-
-}
-
-html,
-body {
-    height: 100%;
-    width : 100%;
 }
 
 body {
@@ -24,75 +20,67 @@ body {
     place-content   : center;
     min-height      : 100dvh;
     background-color: var(--background-body);
+    font-family     : system-ui, -apple-system, sans-serif;
 }
 
+/* Châssis de la calculatrice */
 .rectangle {
-    display         : grid;
-    place-items     : center;
-    background-color: rgba(0, 0, 0, 0.664);
-    width           : 60dvh;
-    height          : 80dvh;
-    border-radius   : 2rem;
-    border          : 10px solid var(--border-calculatrice);
-    box-shadow      : var(--box-shadow-calculatrice);
-
+    display       : flex;
+    flex-direction: column;
+    align-items   : center;
+    gap           : 1.5rem;
+    padding       : 1.8rem;
+    width         : min(92vw, 390px);
+    border-radius : 2rem;
+    border        : 10px solid transparent;
+    background    :
+        linear-gradient(#1f1e1e, #252424) padding-box,
+        var(--border-calculatrice) border-box;
+    box-shadow    : var(--box-shadow-calculatrice);
 }
 
-.numbers {
-    display              : grid;
-    grid-template-columns: repeat(3, 1fr);
-    grid-template-rows   : repeat(4, 75px);
-    grid-template-columns: repeat(3, 105px);
-    gap                  : 1rem;
-    justify-content      : center;
-
-    place-items: center;
-    gap        : 2rem;
-}
-
-.grid-operateurs {
-    display              : grid;
-    place-content        : right;
-    grid-template-columns: repeat(3, 105px);
-    place-content        : calc(2.5em);
-}
-
+/* Écran d'affichage */
 .ecran {
     display         : flex;
-    position        : relative;
-    margin-top      : 2rem;
-    margin-bottom   : 3rem;
-    justify-content : center;
+    justify-content : flex-end;
     align-items     : center;
-    height          : 10dvh;
-    width           : 40dvh;
-    place-items     : center;
-    border-radius   : 0.8dvh;
-    display         : flex;
-    font-size       : 3.5rem;
+    padding         : 0 1.2rem;
+    height          : 85px;
+    width           : 100%;
+    border-radius   : 0.8rem;
+    font-size       : 3rem;
+    color           : #1f1e1e;
     background-color: rgba(158, 158, 158, 0.685);
     box-shadow      : var(--shadow);
+    overflow        : hidden;
 }
 
-.grid-numbers,
-.grid-numbers-zero,
-.grid-operateurs {
+/* Grille du clavier : 4 colonnes x 5 lignes */
+.numbers {
+    display              : grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap                  : 0.85rem;
+    width                : 100%;
+}
+
+/* Style des 20 touches rondes (tes couleurs d'origine) */
+.numbers button {
     width           : 100%;
-    height          : 100%;
+    aspect-ratio    : 1 / 1;
     display         : grid;
     place-content   : center;
-    border-radius   : 25px;
+    border-radius   : 50%;
     background-color: rgb(97, 97, 97);
     border          : 2px solid rgba(0, 0, 0, 0.274);
     color           : white;
-    font-size       : 1.5rem;
+    font-size       : 1.8rem;
     cursor          : pointer;
-    user-select     : contain;
-    font-size       : 2rem;
-    box-shadow      : 0 4px 0 rgba(0, 0, 0, 0.4);
+    user-select     : none;
+    box-shadow      : var(--shadow);
+    transition      : transform 0.08s ease, box-shadow 0.08s ease;
+}
 
-    &:active {
-        transform : scale(0.95) translateY(2px);
-        box-shadow: 0 1px 0 rgba(0, 0, 0, 0.4);
-    }
+.numbers button:active {
+    transform : scale(0.95) translateY(2px);
+    box-shadow: 0 1px 0 rgba(0, 0, 0, 0.4);
 }

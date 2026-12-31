@@ -36,6 +36,14 @@ $logo = './images/logo/NightLife.png';
                 <li><a href="./NightLife/logout.php">Logout</a></li>
             <?php endif; ?>
         </ul>
+        div id="menuToggle">
+        <input id="checkbox" type="checkbox">
+        <label class="toggle-burger" for="checkbox">
+            <div class="bar bar--top"></div>
+            <div class="bar bar--middle"></div>
+            <div class="bar bar--bottom"></div>
+        </label>
+        </div>
     </nav>
 
     <main>
@@ -46,9 +54,8 @@ $logo = './images/logo/NightLife.png';
                     <img src="./images/logo/NightLife-app-de-la-nuits.png" alt="">
                     <a href="./NightLife/index.php"></a>
                     <ul class="nightlife">
-                        <li>Ancré à Bruxelles avant d'élargir</li>
-                        <li>Accès adaptés à chaque rôle</li>
-                        <li>DJ et lieux maîtres de leurs décisions</li>
+                        <a class="button-nightlife" href="./NightLife/index.php">click to see the project</a>
+                        <div class="rotation"></div>
                     </ul>
 
                 </div>
@@ -59,10 +66,9 @@ $logo = './images/logo/NightLife.png';
                     <img src="./images/logo/Calculator.png" alt="">
                     <a href="./Calculatrice/index.php"></a>
                     <ul class="calculator">
-                        <li>
-                        <li>4 opérations sauvegardées</li>
-                        <li>Historique MySQL &amp; compteur global</li>
-                        <li>Accès protégé par session</li>
+                        <a class="button-calculator" href="./Calculatrice/">click to see the project</a>
+                        <div class="rotation"></div>
+
                     </ul>
                 </div>
             </div>

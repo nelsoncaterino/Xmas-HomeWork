@@ -16,28 +16,34 @@
         <div class="ecran"></div>
 
         <!-- 2. Les chiffres sont au même niveau que l'écran -->
-        <div class="numbers">
-            <div class="grid-numbers">7</div>
-            <div class="grid-numbers">8</div>
-            <div class="grid-numbers">9</div>
-            <div class="grid-numbers">4</div>
-            <div class="grid-numbers">5</div>
-            <div class="grid-numbers">6</div>
-            <div class="grid-numbers">1</div>
-            <div class="grid-numbers">2</div>
-            <div class="grid-numbers">3</div>
-            <div class="grid-numbers-zero">0</div>
-        </div>
+     <div class="numbers">
+            <button type="button" class="operateurs">AC</button>
+            <button type="button" class="operateurs">%</button>
+            <button type="button" class="operateurs">⌫</button>
+            <button type="button" class="operateurs">÷</button>
 
-        <!-- 3. Les opérateurs sont bien à l'intérieur de .rectangle -->
-        <div class="operateurs">
-            <div class="operateurs">+</div>
-            <div class="operateurs">-</div>
-            <div class="operateurs">x</div>
-            <div class="operateurs">÷</div>
-            <div class="operateurs">=</div>
+            <button type="button" class="grid-numbers">7</button>
+            <button type="button" class="grid-numbers">8</button>
+            <button type="button" class="grid-numbers">9</button>
+            <button type="button" class="operateurs">×</button>
+
+            <button type="button" class="grid-numbers">4</button>
+            <button type="button" class="grid-numbers">5</button>
+            <button type="button" class="grid-numbers">6</button>
+            <button type="button" class="operateurs">-</button>
+
+            <button type="button" class="grid-numbers">1</button>
+            <button type="button" class="grid-numbers">2</button>
+            <button type="button" class="grid-numbers">3</button>
+            <button type="button" class="operateurs">+</button>
+
+            <button type="button" class="numbers-double-zero">00</button>
+            <button type="button" class="numbers-zero">0</button>
+            <button type="button" class="grid-numbers">,</button>
+            <button type="button" class="operateurs egal">=</button>
         </div>
-    </div> <!-- Fermeture de .rectangle -->
+    </div>
+
 
     <!-- 
     <footer>
